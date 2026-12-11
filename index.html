@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarba | DecodeLabs Project 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">AARBA<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#empathy">Empathy</a></li>
+      <li><a href="#steps">Roadmap</a></li>
+    </ul>
+    <button class="btn" onclick="sayHello()">Let's Talk</button>
+    <button id="menuBtn" onclick="toggleMenu()">☰</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>Building Clean & <span>Responsive</span> Websites For Every Screen.</h1>
+      <p>I am a Full-Stack Intern at DecodeLabs. This is Project 1 - Responsive Frontend Interface built with only HTML, CSS & JavaScript. No Frameworks.</p>
+      <button class="btn" onclick="sayHello()">View My Work ↓</button>
+    </div>
+    <div class="hero-img">Mocha Mousse<br>+ Ethereal Blue<br>+ Moonlit Grey</div>
+  </section>
+
+  <section class="section" id="services">
+    <h2>What I Do - Pillar 3</h2>
+    <div class="cards">
+      <article class="card"><h3>Semantic HTML5</h3><p>Using header, nav, main, article, footer - not just divs. Better for Accessibility & SEO.</p></article>
+      <article class="card"><h3>CSS Grid + Flexbox</h3><p>Grid for full page layout, Flexbox for navbar & small components.</p></article>
+      <article class="card"><h3>Mobile-First</h3><p>Single column first, then 768px Tablet & 1024px Desktop with min-width.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="empathy">
+    <h2>Pillar 1 - Empathy Map</h2>
+    <div class="empathy">
+      <div><b>SAYS</b><p>"I want a website that works on my phone."</p></div>
+      <div><b>THINKS</b><p>"Is this site easy and fast to use?"</p></div>
+      <div><b>DOES</b><p>Opens site on mobile, scrolls quickly.</p></div>
+      <div><b>FEELS</b><p>Frustrated if slow, Happy if clean.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <h2>Execution Roadmap - 6 Steps</h2>
+    <div class="steps"><span>1. Discovery</span><span>2. Wireframe</span><span>3. Semantics</span><span>4. Style</span><span>5. Logic</span><span>6. Audit</span></div>
+  </section>
+</main>
+
+<footer><p>Made by Aarba Rauf | DecodeLabs - Project 1 | Week 1 | You Are The Architect</p></footer>
+
+<script src="script.js"></script>
+</body>
+  </html>
